@@ -1,0 +1,20 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	conn
+#open	2026-04-16-00-00-00
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	service	duration	orig_bytes	resp_bytes	conn_state	local_orig	local_resp	missed_bytes	history	orig_pkts	orig_ip_bytes	resp_pkts	resp_ip_bytes	tunnel_parents	label	detailed-label
+#types	time	string	addr	port	addr	port	enum	string	interval	count	count	string	bool	bool	count	string	count	count	count	count	set[string]	string	string
+1545479914.100000	C1	192.168.1.10	51524	8.8.8.8	53	udp	dns	0.012	72	120	SF	-	-	0	Dd	1	100	1	148	-	Benign	-
+1545479915.200000	C2	192.168.1.11	44310	192.168.1.1	80	tcp	http	0.221	340	900	SF	-	-	0	ShADadFf	6	620	7	1180	-	Benign	-
+1545479916.300000	C3	192.168.1.12	61000	172.217.10.14	443	tcp	ssl	1.314	1450	3200	SF	-	-	0	ShADadFf	14	2010	18	4100	-	Benign	-
+1545479917.400000	C4	192.168.1.195	43822	185.244.25.235	23	tcp	-	0.003	0	0	S0	-	-	0	S	1	40	0	0	-	Malicious	Mirai
+1545479918.500000	C5	192.168.1.195	43823	185.244.25.235	2323	tcp	-	0.004	0	0	S0	-	-	0	S	1	40	0	0	-	Malicious	Mirai
+1545479919.600000	C6	192.168.1.195	43824	203.0.113.77	48101	tcp	-	0.002	0	0	REJ	-	-	0	Sr	1	40	1	40	-	Malicious	Mirai
+1545479920.700000	C7	192.168.1.13	52000	1.1.1.1	53	udp	dns	0.010	68	104	SF	-	-	0	Dd	1	96	1	132	-	Benign	-
+1545479921.800000	C8	192.168.1.195	53000	198.51.100.42	6667	tcp	irc	0.700	220	95	SF	-	-	0	ShADadFf	4	380	3	230	-	Malicious	Mirai
+1545479922.900000	C9	192.168.1.14	52525	93.184.216.34	80	tcp	http	0.330	410	1100	SF	-	-	0	ShADadFf	5	610	8	1420	-	Benign	-
+1545479923.100000	C10	192.168.1.195	53990	45.33.32.156	23	tcp	-	0.001	0	0	S0	-	-	0	S	1	40	0	0	-	Malicious	Mirai
+#close	2026-04-16-00-00-01
+

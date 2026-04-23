@@ -1,0 +1,105 @@
+{
+  "official_dataset_root": "https://mcfp.felk.cvut.cz/publicDatasets/IoT-23-Dataset/IndividualScenarios",
+  "malware_families": [
+    "Mirai",
+    "Kenjiro",
+    "Linux.Hajime",
+    "Muhstik"
+  ],
+  "default_scenarios": [
+    {
+      "name": "mirai_34",
+      "type": "malware",
+      "family": "Mirai",
+      "scenario": 1,
+      "url": "https://mcfp.felk.cvut.cz/publicDatasets/IoT-23-Dataset/IndividualScenarios/CTU-IoT-Malware-Capture-34-1/bro/conn.log.labeled",
+      "target": "data/raw/mirai_34_conn.log.labeled",
+      "note": "Small file (2.8MB) - Good for testing"
+    },
+    {
+      "name": "kenjiro_17",
+      "type": "malware",
+      "family": "Kenjiro",
+      "scenario": 10,
+      "url": "https://mcfp.felk.cvut.cz/publicDatasets/IoT-23-Dataset/IndividualScenarios/CTU-IoT-Malware-Capture-17-1/bro/conn.log.labeled",
+      "target": "data/raw/kenjiro_17_conn.log.labeled",
+      "note": "Large file (7.6GB) - Use max-rows-per-file limit"
+    },
+    {
+      "name": "hajime_9",
+      "type": "malware",
+      "family": "Linux.Hajime",
+      "scenario": 18,
+      "url": "https://mcfp.felk.cvut.cz/publicDatasets/IoT-23-Dataset/IndividualScenarios/CTU-IoT-Malware-Capture-9-1/bro/conn.log.labeled",
+      "target": "data/raw/hajime_9_conn.log.labeled",
+      "note": "Medium file (947MB)"
+    },
+    {
+      "name": "muhstik_3",
+      "type": "malware",
+      "family": "Muhstik",
+      "scenario": 19,
+      "url": "https://mcfp.felk.cvut.cz/publicDatasets/IoT-23-Dataset/IndividualScenarios/CTU-IoT-Malware-Capture-3-1/bro/conn.log.labeled",
+      "target": "data/raw/muhstik_3_conn.log.labeled",
+      "note": "Small file (23MB)"
+    },
+    {
+      "name": "benign_honeypot_5",
+      "type": "benign",
+      "family": "Benign",
+      "scenario": 23,
+      "url": "https://mcfp.felk.cvut.cz/publicDatasets/IoT-23-Dataset/IndividualScenarios/CTU-Honeypot-Capture-5-1/bro/conn.log.labeled",
+      "target": "data/raw/benign_honeypot_5_conn.log.labeled",
+      "note": "Very small file (178KB) - Amazon Echo traffic"
+    }
+  ],
+  "commented_scenarios": [
+    {
+      "comment": "Additional Mirai scenarios - commented out to reduce downloads",
+      "scenarios": [
+        {
+          "name": "mirai_43",
+          "type": "malware",
+          "family": "Mirai",
+          "scenario": 2,
+          "url": "https://mcfp.felk.cvut.cz/publicDatasets/IoT-23-Dataset/IndividualScenarios/CTU-IoT-Malware-Capture-43-1/labeled/conn.log.labeled",
+          "target": "data/raw/mirai_43_conn.log.labeled",
+          "note": "Large file (8.7GB)"
+        },
+        {
+          "name": "mirai_35",
+          "type": "malware",
+          "family": "Mirai",
+          "scenario": 14,
+          "url": "https://mcfp.felk.cvut.cz/publicDatasets/IoT-23-Dataset/IndividualScenarios/CTU-IoT-Malware-Capture-35-1/bro/conn.log.labeled",
+          "target": "data/raw/mirai_35_conn.log.labeled",
+          "note": "Medium file (1.2GB)"
+        }
+      ]
+    },
+    {
+      "comment": "Additional Benign scenarios - commented out to reduce downloads",
+      "scenarios": [
+        {
+          "name": "benign_somfy_01",
+          "type": "benign",
+          "family": "Benign",
+          "scenario": 21,
+          "url": "https://mcfp.felk.cvut.cz/publicDatasets/IoT-23-Dataset/IndividualScenarios/CTU-Honeypot-Capture-7-1/Somfy-01/bro/conn.log.labeled",
+          "target": "data/raw/benign_somfy_01_conn.log.labeled",
+          "note": "Very small file (18KB) - Somfy Doorlock"
+        },
+        {
+          "name": "benign_honeypot_4",
+          "type": "benign",
+          "family": "Benign",
+          "scenario": 22,
+          "url": "https://mcfp.felk.cvut.cz/publicDatasets/IoT-23-Dataset/IndividualScenarios/CTU-Honeypot-Capture-4-1/bro/conn.log.labeled",
+          "target": "data/raw/benign_honeypot_4_conn.log.labeled",
+          "note": "Very small file (60KB) - Phillips HUE"
+        }
+      ]
+    }
+  ]
+}
+
